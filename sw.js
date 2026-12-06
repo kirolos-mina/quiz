@@ -5,9 +5,9 @@ const SHELL = [
   './manifest.webmanifest',
   './icons/icon-192.png',
   './icons/icon-512.png',
-    './assets/index-BVzFeiQT.js',
-  './assets/index-CV2Va6mZ.css',
-  './assets/bg-D6F9xKeM.jpg',
+    './assets/index-CIAoSG0K.js',
+  './assets/index-CZ5q6Ceq.css',
+  './assets/bg-F4HU0KRv.jpg',
 ];
 
 self.addEventListener('install', (event) => {
