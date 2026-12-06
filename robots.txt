@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kirolos-mina.github.io/quiz/sitemap.xml

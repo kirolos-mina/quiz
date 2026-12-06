@@ -1,4 +1,4 @@
-const CACHE = 'qz-v21';
+const CACHE = 'qz-v22';
 const ASSETS = [
   "./assets/bg-DRkzOJAv.webp",
   "./assets/bg-Dq3lzFRe.jpg",
