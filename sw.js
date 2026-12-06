@@ -1,5 +1,14 @@
 const CACHE = 'qz-v2';
-const ASSETS = __ASSETS__;
+const ASSETS = [
+  "./assets/bg-DRkzOJAv.webp",
+  "./assets/bg-Dq3lzFRe.jpg",
+  "./assets/index-D4eHbnE9.js",
+  "./assets/index-y646_nKm.css",
+  "./manifest.webmanifest",
+  "./icons/icon-192.png",
+  "./icons/icon-512.png",
+  "./index.html"
+];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
 });
