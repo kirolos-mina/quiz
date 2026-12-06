@@ -1,9 +1,9 @@
-const CACHE = 'qz-v4';
+const CACHE = 'qz-v5';
 const ASSETS = [
   "./assets/bg-DRkzOJAv.webp",
   "./assets/bg-Dq3lzFRe.jpg",
-  "./assets/index-BqEbBNcM.css",
-  "./assets/index-DWjMQ_mR.js",
+  "./assets/index-B2IA2Ho5.css",
+  "./assets/index-B9g3OPam.js",
   "./assets/welcome-greet-DrF2xy_R.mp3",
   "./manifest.webmanifest",
   "./icons/icon-192.png",
