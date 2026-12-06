@@ -5,7 +5,7 @@ const SHELL = [
   './manifest.webmanifest',
   './icons/icon-192.png',
   './icons/icon-512.png',
-    './assets/index--rWznQh0.js',
+    './assets/index-CAIai6x3.js',
   './assets/index-CKvmpnKa.css',
   './assets/bg-DRkzOJAv.webp',
   './assets/bg-Dq3lzFRe.jpg',
