@@ -2,8 +2,8 @@ const CACHE = 'qz-v1';
 const ASSETS = [
   "./assets/bg-DRkzOJAv.webp",
   "./assets/bg-Dq3lzFRe.jpg",
-  "./assets/index-BssQMAWi.js",
-  "./assets/index-CoyT1bYq.css",
+  "./assets/index-CmFLWOBg.css",
+  "./assets/index-D4tnDjas.js",
   "./manifest.webmanifest",
   "./icons/icon-192.png",
   "./icons/icon-512.png"
