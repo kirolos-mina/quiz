@@ -5,8 +5,8 @@ const SHELL = [
   './manifest.webmanifest',
   './icons/icon-192.png',
   './icons/icon-512.png',
-    './assets/index-CIAoSG0K.js',
-  './assets/index-CZ5q6Ceq.css',
+    './assets/index-rsYirhFp.js',
+  './assets/index-D1c7K25Y.css',
   './assets/bg-F4HU0KRv.jpg',
 ];
 
