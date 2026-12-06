@@ -3,7 +3,7 @@ const ASSETS = [
   "./assets/bg-DRkzOJAv.webp",
   "./assets/bg-Dq3lzFRe.jpg",
   "./assets/index-B2IA2Ho5.css",
-  "./assets/index-B9g3OPam.js",
+  "./assets/index-B_jgJP6q.js",
   "./assets/welcome-greet-DrF2xy_R.mp3",
   "./manifest.webmanifest",
   "./icons/icon-192.png",
